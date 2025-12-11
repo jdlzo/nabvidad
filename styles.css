@@ -1,46 +1,92 @@
+
 body {
     margin: 0;
-    padding: 0;
-    height: 100vh;
-    overflow: hidden;
-    font-family: Arial, sans-serif;
-
-    /* Fondo navideño (rojo y verde con un degradado suave) */
-    background: linear-gradient(135deg, #0d7a27, #b30000);
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(120deg, #c53f3f, #263486d8);
+    color: #fff;
 }
 
-.container {
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
+
+header {
     text-align: center;
-    color: white;
+    padding: 20px;
+    background: rgba(0, 0, 0, 0.3);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+nav a:hover {
+    text-decoration: underline;
+}
+
+
+.principal {
+    text-align: center;
+    margin-top: 40px;
 }
 
 .arbol {
     width: 200px;
-    animation: bounce 3s infinite ease-in-out;
+    margin-top: 20px;
+    filter: drop-shadow(0 0 10px #ffffff);
 }
 
-/* animación opcional del árbol */
-@keyframes bounce {
-    0% { transform: translateY(0); }
-    50% { transform: translateY(-10px); }
-    100% { transform: translateY(0); }
+.info-section {
+    margin: 50px auto;
+    width: 80%;
+    background: rgba(255, 255, 255, 0.103);
+    padding: 25px;
+    border-radius: 30px;
+    backdrop-filter: blur(5px);
 }
 
-/* Estilo de copos (se crean por JS) */
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: rgba(0,0,0,0.4);
+    margin-top: 50px;
+}
+
 .snowflake {
     position: fixed;
     top: -10px;
-    color: white;
-    font-size: 20px;
+    background: rgb(255, 255, 255);
+    border-radius: 50%;
     pointer-events: none;
-    animation: fall linear infinite;
+    animation-name: caer;
+    animation-timing-function: linear;
 }
 
-@keyframes fall {
-    0% { transform: translateY(0); opacity: 1; }
-    100% { transform: translateY(110vh); opacity: 0; }
+.snowflake {
+    position: fixed;
+    top: -10px;
+    background: white;
+    border-radius: 50%;
+    pointer-events: none;
+    animation-name: caer;
+    animation-timing-function: linear;
+}
+
+@keyframes caer {
+    to {
+        transform: translateY(110vh);
+    }
 }
